@@ -4,6 +4,8 @@ Use your phone as a touch controller for GTA V on a Windows PC, with a Free Fire
 
 The PC runs a small Python server. Your phone opens a web page (same Wi-Fi) and sends touches over a WebSocket.
 
+[Compare input modes](#modes) · [Set up the controller](#setup) · [Customise the layout](#customising) · [Troubleshoot](#troubleshooting)
+
 ## Screenshots
 
 Landscape touch UI (shown in keyboard/mouse mode; gamepad mode hides buttons that don't exist on an Xbox pad).
